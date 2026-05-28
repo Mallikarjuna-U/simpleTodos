@@ -1,0 +1,30 @@
+.todo-container {
+  background-color: transparent;
+  width: auto;
+  height: 50px;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Roboto';
+}
+
+.todo-content {
+  color: black;
+  font-size: 16px;
+  width: auto;
+  background-color: transparent;
+}
+
+.delete-button {
+  border-radius: 10px;
+  background-color: transparent;
+  color: #ff8542;
+  width: 120px;
+  height: 40px;
+  font-family: 'Roboto';
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
